@@ -4,11 +4,11 @@
 
 *IUH.Vichdo · PROCON Việt Nam 2026*
 
-Giờ nhìn lại dòng chữ “PROCON hội cụt tay”, mình vẫn thấy buồn cười. Hồi đó mà có ai bảo tụi mình sẽ giành giải Nhì, chắc mình đã lấy bút đỏ ghi thêm một dòng ngay bên dưới.
+Chuyến hành trình kỳ diều chỉ vỏn vẹn 1 tháng và vẫn không nghĩ là 5 đứa mình đã cùng nhau đạt được giải Vô địch và Nhì procon.
 
 ## Những ngày đầu
 
-Những ngày đầu, cả đám PROCON kéo nhau qua nhà thầy Lữ làm code camp. Ban ngày ngồi code trong phòng thầy, tối đến cả đám ngủ luôn trong phòng thầy.
+Những ngày đầu, cả đám PROCON kéo nhau qua nhà thầy Lữ làm code camp. Và ngay lập tức lấy phòng thầy làm căn cứ. 
 
 <p align="center"><img src="anh/02.png" width="61%" alt="Góc làm PROCON bên giường, cạnh gói bánh"> <img src="anh/03.png" width="34.3%" alt="Một góc ngồi sát kệ sách"></p>
 
@@ -24,7 +24,7 @@ Tụi mình tự làm một trang để xem mấy chiếc xe chạy đi ăn mì.
 
 <p align="center"><img src="anh/replay-3h.png" width="300" alt="Xem lại trận đấu trên laptop lúc 3 giờ sáng trong phòng thầy Lữ"></p>
 
-3 giờ sáng. Đứa bên cạnh ngủ rồi, đứa còn thức vẫn ngồi tua lại trận vừa rồi.
+3 giờ sáng. Vì quá cay vì thua nên ngồi tua lại trận đấu xem vì sao thua.
 
 *Ủa, sao thua ta?*
 
@@ -52,7 +52,7 @@ Bốn cái thẻ, hai cái tên. **IUH.Brainiac** và **IUH.Vichdo**.
 
 ![Phòng thi PROCON Việt Nam 2026](anh/09.png)
 
-Ở phòng hôm trước, tụi mình muốn đấu lại bao nhiêu lần cũng được. Ngồi vào đây, tự dưng thấy nhớ cái nút chạy lại ghê.
+Căn phòng để lại quá nhiều cảm xúc. Lúc thì top 1, vui đến mức tưởng sắp vô địch rồi, xong đột nhiên top 8 thì lại tưởng bét rồi.
 
 ![Bảng B vòng 2 với hai đội IUH ở hai vị trí đầu](anh/10.png)
 
@@ -60,7 +60,7 @@ Hết vòng 2, nhìn hai dòng đầu bảng B mà sướng. Brainiac đứng nh
 
 ## Ngày cuối cùng của map cuối cùng
 
-Vào chung kết, tụi mình về thứ 8 trận đầu, thứ 7 trận sau. Đến trận thứ ba mới lên được hạng 3.
+Vào chung kết, tụi mình về thứ 8 trận đầu, thứ 7 trận sau. Tưởng khuyến khích. Thì đến trận thứ ba đột nhiên lên hạng 3 sát hạng nhì.
 
 Rồi tới ngày cuối của map cuối.
 
@@ -68,7 +68,7 @@ Rồi tới ngày cuối của map cuối.
 
 **Nhất trận cuối. 48,25 điểm. Hạng 4 chung cuộc.**
 
-Vừa khít giải Nhì.
+Vừa khít giải Nhì. Còn đội IUH.Brainiac thì vừa khít Vô địch. Vào lúc đếm ngược 10, 9, 8, đến 5 thì đột nhiên mình thấy team mình lên top 4 và team Brainiac lên vô địch. Bọn em ngay lập tức đứng dậy và nhảy lên đồng thời hét thật to. 4 Đứa bọn mình đã vỡ ào trong cảm xúc.
 
 Viết ra có mấy chữ mà giờ nhìn lại tấm hình này, tim mình vẫn đập nhanh. Phải đợi đến tận ngày cuối cùng đó, tụi mình mới biết là làm được rồi.
 
@@ -78,7 +78,7 @@ Viết ra có mấy chữ mà giờ nhìn lại tấm hình này, tim mình vẫ
 
 ![Khoảnh khắc IUH.Brainiac nâng cúp vô địch PROCON 2026 trên sân khấu](anh/13.png)
 
-*Còn đây là lúc được chụp ké với nhà vô địch IUH.Brainiac :>*
+*4 người cùng nhau nâng cúp*
 
 ---
 
@@ -86,4 +86,4 @@ Biết NAPROCK năm sau đổi đề, mình hơi tiếc. Thi xong về, mình v�
 
 Giờ thì mình biết nên viết gì vào chỗ trống dưới tờ giấy hôm đó rồi.
 
-**“Ê, tụi mình được giải Nhì rồi nè!”**
+**“Ê, Vô địch rồi nè”**
