@@ -2,7 +2,9 @@
 
 Bộ giải C++17 cho bài toán điều phối xe trên lưới lục giác tại PROCON 2026. Alpha lập tuyến ghé quán udon, hẹn xe tiếp xăng và ước lượng tác động của vị trí cuối ngày lên những ngày sau.
 
-**[Đọc báo cáo hành trình từ Hexgen đến Alpha](docs/HANH_TRINH.md)** · 13/11–27/12/2026
+**[Chuyện tụi mình đi thi PROCON](docs/HANH_TRINH.md)** · [Từ Hexgen đến Alpha](docs/KY_THUAT.md)
+Mở [docs/index.html](docs/index.html) trong trình duyệt sau khi tải kho về để xem album ngoại tuyến. Chọn một ảnh rồi dùng phím ← và → để xem tiếp.
+
 
 ## Chạy một trận mẫu
 
@@ -43,4 +45,4 @@ Chuỗi `001` gán loại xe theo thứ tự trong `agents`. Số 0 là xe tuầ
 
 Kho lưu bản Alpha ngày 15/12/2026 từ commit nội bộ `e197dfe`. Mặc định mạng A tham gia đánh giá trong ALNS. Chế độ `match` đếm xe trên đường sau khi di chuyển và kiểm tra xăng lúc xuất phát. Đây là bản mô phỏng một đội, không đo TC4 của máy chủ.
 
-Báo cáo bao gồm cả Hexgen trước đó và các thử nghiệm đến 26/12. Kho chỉ đóng gói mã chạy Alpha và ví dụ tổng hợp. Muốn tái lập các bảng đo lịch sử cần thêm bản đồ, phiên bản đối chứng và nhật ký gốc được lưu riêng.
+Báo cáo kỹ thuật bao gồm cả Hexgen trước đó và các thử nghiệm đến 26/12. Kho chỉ đóng gói mã chạy Alpha và ví dụ tổng hợp. Muốn tái lập các bảng đo lịch sử cần thêm bản đồ, phiên bản đối chứng và nhật ký gốc được lưu riêng.
