@@ -2,7 +2,7 @@
 
 # Chuyện tụi mình đi thi PROCON
 
-*IUH.Vichdo · PROCON Việt Nam 2026*
+*IUH.Vichdo và IUH.Brainiac · PROCON Việt Nam 2026*
 
 Chuyến hành trình kỳ diều chỉ vỏn vẹn 1 tháng và vẫn không nghĩ là 5 đứa mình đã cùng nhau đạt được giải Vô địch và Nhì procon.
 
