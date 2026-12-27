@@ -8,21 +8,33 @@ Giờ nhìn lại dòng chữ “PROCON hội cụt tay”, mình vẫn thấy b
 
 ## Những ngày đầu
 
+Những ngày đầu, cả đám PROCON kéo nhau qua nhà thầy Lữ làm code camp. Ban ngày ngồi code trong phòng thầy, tối đến cả đám ngủ luôn trong phòng thầy.
+
 <p align="center"><img src="anh/02.png" width="61%" alt="Góc làm PROCON bên giường, cạnh gói bánh"> <img src="anh/03.png" width="34.3%" alt="Một góc ngồi sát kệ sách"></p>
 
-Đứa ngồi cạnh giường, đứa ngồi sát kệ sách. Cái bàn con vừa đủ chỗ cho laptop, con chuột với gói bánh.
+Đứa ngồi cạnh giường, đứa ngồi sát kệ sách. Còn cái giường thì kiêm luôn chỗ tổ chức giải đấu nội bộ.
 
-Tụi mình tự làm hẳn một trang để xem mấy chiếc xe chạy đi ăn mì. Có lần một chiếc đứng im cả ngày vì hết xăng. Phải tua lại đến tận tối hôm trước mới hiểu vì sao.
+![Cả đám quây quanh chiếc laptop đặt trên giường](anh/04.png)
 
-![Cả nhóm quây quanh chiếc laptop mở trang theo dõi trận đấu](anh/04.png)
+![Cận cảnh bảng điểm trận đấu trên chiếc laptop ở giữa giường](anh/bang-diem.png)
 
-Mình thích tấm này nhất. Ban đầu mỗi đứa một máy, một góc. Đến lúc cho mấy con bot đấu với nhau thì cả đám lại chụm đầu vào một cái màn hình.
+Tụi mình tự làm một trang để xem mấy chiếc xe chạy đi ăn mì. Lúc đầu cả đám chụm đầu coi trên laptop. Sau thấy chưa đủ hồi hộp, tụi mình mở luôn lên tivi coi trực tiếp :))
+
+<p align="center"><img src="anh/truc-tiep.png" width="48%" alt="Bản đồ trận đấu được chiếu trực tiếp trên tivi"> <img src="anh/xem-chung.png" width="48%" alt="Cả đám tụ tập trước tivi theo dõi trận đấu"></p>
+
+<p align="center"><img src="anh/replay-3h.png" width="300" alt="Xem lại trận đấu trên laptop lúc 3 giờ sáng trong phòng thầy Lữ"></p>
+
+3 giờ sáng. Đứa bên cạnh ngủ rồi, đứa còn thức vẫn ngồi tua lại trận vừa rồi.
+
+*Ủa, sao thua ta?*
+
+Giờ nhìn tấm này, mình chẳng nhớ trận đó thua vì gì nữa. Chỉ nhớ hồi ấy, quay qua bên cạnh lúc nào cũng có đứa trong phòng.
 
 ## Thêm một trận nữa thôi
 
 ![Bảng điểm trên TV trong buổi đấu cuối để chọn solver](anh/05.png)
 
-Đến buổi đấu cuối, tụi mình đưa bảng điểm lên hẳn TV. Bao nhiêu lần sửa rồi chạy lại, lần này phải chọn một bản solver để mang đi thi.
+Vẫn là bảng điểm trên tivi. Nhưng lần này, đấu xong là phải chốt bản solver mang đi thi.
 
 Chốt xong vẫn muốn chạy thêm một trận nữa cho chắc.
 
