@@ -1,10 +1,10 @@
-<p align="center"><img src="anh/01.png" width="340" alt="Tờ giấy viết tay dán trên tường, PROCON hại cụt tay"></p>
+<p align="center"><img src="anh/01.png" width="340" alt="Tờ giấy viết tay dán trên tường, PROCON hội cụt tay"></p>
 
 # Chuyện tụi mình đi thi PROCON
 
 *IUH.Vichdo · PROCON Việt Nam 2026*
 
-Giờ nhìn lại dòng chữ “PROCON hại cụt tay”, mình vẫn thấy buồn cười. Hồi đó mà có ai bảo tụi mình sẽ giành giải Nhì, chắc mình đã lấy bút đỏ ghi thêm một dòng ngay bên dưới.
+Giờ nhìn lại dòng chữ “PROCON hội cụt tay”, mình vẫn thấy buồn cười. Hồi đó mà có ai bảo tụi mình sẽ giành giải Nhì, chắc mình đã lấy bút đỏ ghi thêm một dòng ngay bên dưới.
 
 ## Những ngày đầu
 
